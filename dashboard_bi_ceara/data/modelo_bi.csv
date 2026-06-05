@@ -1,0 +1,8 @@
+﻿tabela,tipo,relacionamento/uso,campos_chave,observacao
+dados_municipios,Dimensão / fato largo,"Use como tabela principal para cartões, rankings, mapas e tabelas.",municipio,Colunas já estão limpas e numéricas para Power BI/Looker Studio.
+indicadores_long,Fato longo,Use para gráficos por categoria/indicador e filtros dinâmicos.,"municipio, indicador, ano_referencia",Ideal para construir gráficos flexíveis por indicador.
+fortaleza_resumo,Fato específico,Use para reproduzir os cards do dashboard de Fortaleza.,indicador,Contém dados do dashboard visual enviado.
+fortaleza_pib_serie,Série temporal,Use para gráfico de linha de evolução do PIB.,ano,Valores em R$ bilhões.
+fortaleza_setores,Composição setorial,Use para gráfico de barras/rosca de setores do PIB.,setor,Participação percentual do PIB de Fortaleza.
+rankings,Tabela auxiliar,Use para slides ou cards de top 10.,"tipo_ranking, ranking",Rankings calculados a partir da base limpa.
+fontes,Referência,Use para documentação e rodapé do dashboard.,fonte,Citar no relatório final.

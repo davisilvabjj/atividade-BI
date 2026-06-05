@@ -1,0 +1,22 @@
+﻿indicador,valor,unidade,ano_referencia,categoria,fonte_observacao
+PIB,86.9,R$ bilhões,2023,Economia,Dashboard do grupo/IBGE: PIB dos Municípios 2023
+PIB per capita,35796.74,R$,2023,Economia,Dashboard do grupo/IBGE
+Participação no PIB do Ceará,37.4,%,2023,Economia,Dashboard do grupo
+Ranking no Nordeste,1,posição,2023,Economia,Dashboard do grupo
+Ranking nacional,15,top,2023,Economia,Dashboard do grupo
+População,2.3,milhões,2023,Demografia,Dashboard do grupo
+Área Territorial,314.9,km²,2023,Demografia,Dashboard do grupo
+IDH,0.754,índice,2010,Social,Dashboard do grupo
+Pessoas ocupadas,1.38,milhão,2023,Mercado de trabalho,Dashboard do grupo
+Taxa de desemprego,10.2,%,2023,Mercado de trabalho,Dashboard do grupo
+Trabalhadores informais,43.6,%,2023,Mercado de trabalho,Dashboard do grupo
+Salário médio mensal,2625,R$,2023,Mercado de trabalho,Dashboard do grupo
+Taxa de escolarização 6 a 14 anos,97.1,%,2023,Social,Dashboard do grupo
+Esperança de vida ao nascer,75.2,anos,2023,Social,Dashboard do grupo
+Mortalidade infantil,11.7,por mil nascidos vivos,2023,Social,Dashboard do grupo
+Cobertura de Atenção Básica,73.5,%,2023,Saúde,Dashboard do grupo
+Domicílios com saneamento adequado,62.1,%,2023,Saneamento,Dashboard do grupo
+Turistas,2.1,milhões (1º semestre),2023,Turismo,SETUR-CE/Observatório do Turismo de Fortaleza
+Movimentação econômica do turismo,13,R$ bilhões,2023,Turismo,SETUR-CE/Observatório do Turismo de Fortaleza
+Taxa média de ocupação hoteleira,82,%,2023,Turismo,SETUR-CE/Observatório do Turismo de Fortaleza
+Empregos gerados diretamente pelo turismo,215,mil,2023,Turismo,SETUR-CE/Observatório do Turismo de Fortaleza
